@@ -19,4 +19,4 @@ Dự án MCU dùng FreeRTOS, làm việc nhóm theo Git branch.
 - Trung: Điều khiển một động cơ servo - 5V - PWM
 
 Test GitHub on MacBook M1 Pro.
-Đã test thành công trên MACOS
+Đã test thành công trên MACOS, tạo thành công
