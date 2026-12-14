@@ -17,3 +17,5 @@ Dự án MCU dùng FreeRTOS, làm việc nhóm theo Git branch.
 - Nam: OLED + INA219 dùng chung một bus I2C.
 - Hùng: Đọc 2 cảm biến ánh sáng LDR - ADC
 - Trung: Điều khiển một động cơ servo - 5V - PWM
+
+Test GitHub on MacBook M1 Pro.
